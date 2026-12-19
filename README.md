@@ -1,25 +1,82 @@
-<h1 align="center">Hi 👋, I'm Yusuf</h1>
-<img  src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/grid-snake.svg"
-       alt="snake" /></a>
+<div align="center">
+
+# Yusuf M.
+
+### DevOps Engineer | Cloud Security & DevSecOps
+
+**Building secure, reliable and automated cloud infrastructure.**
+
+London, United Kingdom
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yusuf-m-tech/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YusTech123)
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-6447B5?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
+
 </div>
 
-<h3 align="center">A determined individual seeking a career in software engineering with a drive to succeed in the field.</h3>
+---
 
-- 🌱 I’m currently learning **C++ & Data Structure Algorithms**
+## About me
 
-- 👨‍💻 All of my projects are available at [https://yusufjourney.tech/](https://yusufjourney.tech/)
+I'm an SC-cleared DevOps Engineer with hands-on experience delivering and supporting Azure and AWS infrastructure across build, release and live-service operations. I hold an MSc in Software Engineering and have a background in infrastructure, networking and systems administration.
 
-- 📫 How to reach me **Yusufmahamed242@gmail.com**
+My focus is cloud security and DevSecOps: integrating security into delivery pipelines, reducing infrastructure risk and securing cloud-native workloads from code to runtime.
 
-- ⚡ Fun fact **I'm Very Funny**
+## Featured project
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yusuf-m-tech" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yusuf-m-tech" height="30" width="40" /></a>
-</p>
+### [Raspberry Pi — Cloud-Native Security Lab](https://github.com/YusTech123/pi-cloud-security-lab)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> </p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yusuftech123&show_icons=true&theme=tokyonight&title_color=ec0909&text_color=000000&bg_color=14c3e6&locale=en&layout=compact" alt="yusuftech123" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yusuftech123&theme=highcontrast" alt="yusuftech123" /></p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yusuftech123" alt="yusuftech123" /></a> </p>
+![Status](https://img.shields.io/badge/Status-In%20progress-1E40AF?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Code%20to%20Runtime-334155?style=flat-square)
+
+An end-to-end DevSecOps lab built on Raspberry Pi 5, K3s, Python Flask and PostgreSQL. The project explores how security controls work together across the application, software supply chain and infrastructure, with practical tests to validate their effectiveness.
+
+| Security area | Implementation and validation |
+| :--- | :--- |
+| Software supply chain | GitHub Actions, Trivy scanning, vulnerability gates and digest-pinned deployments |
+| Kubernetes security | Admission controls, non-root workloads and tested database network isolation |
+| Identity and access | Restricted database permissions and JWT-based API authentication |
+| Application security | Reproduced, remediated and retested broken object-level authorisation (BOLA) |
+
+[Explore the project and security evidence →](https://github.com/YusTech123/pi-cloud-security-lab) · [View CI/CD workflows →](https://github.com/YusTech123/pi-cloud-security-lab/actions)
+
+## Technical expertise
+
+| Domain | Technologies and practices |
+| :--- | :--- |
+| Cloud platforms | Microsoft Azure · AWS |
+| Infrastructure as Code | Terraform · Checkov |
+| Containers & orchestration | Docker · Kubernetes · K3s · Helm |
+| CI/CD & automation | Azure DevOps · GitHub Actions · Git · YAML |
+| Cloud & application security | IAM · RBAC · Trivy · NetworkPolicies · Vulnerability management |
+| Systems & scripting | Linux · Bash · PowerShell · Python |
+| Networking & observability | TCP/IP · DNS · Azure Monitor · Log Analytics · AWS CloudWatch |
+
+## Certifications & education
+
+- Certified Kubernetes Administrator (CKA) — CNCF / Linux Foundation
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- MSc Software Engineering — University of Westminster
+
+## Current focus
+
+- Cloud security architecture and cloud-native threat modelling
+- Kubernetes workload hardening and least-privilege access
+- Secure CI/CD pipelines and software supply chain security
+- Infrastructure security and automated security validation
+
+---
+
+<div align="center">
+
+**Build securely. Automate consistently. Validate continuously.**
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/yusuf-m-tech/) · [Browse my repositories](https://github.com/YusTech123?tab=repositories)
+
+</div>
