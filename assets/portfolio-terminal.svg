@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="207" viewBox="0 0 1000 207" role="img" aria-labelledby="title desc">
+<title id="title">Explore my portfolio terminal</title><desc id="desc">Animated preview of Yusuf's technical background. Click to explore the interactive portfolio once GitHub Pages is enabled.</desc>
+<style>
+.cursor{animation:blink 1.1s steps(1) infinite}
+.output{animation:appear .45s both}
+.a{animation-delay:1.15s}.b{animation-delay:1.6s}.c{animation-delay:2.05s}
+.typed{animation:typing 1s steps(6) both}
+@keyframes blink{50%{opacity:0}}@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@keyframes typing{from{width:0}to{width:90px}}
+@media(prefers-reduced-motion:reduce){.cursor,.output,.typed{animation:none}}
+</style>
+<defs><clipPath id="type"><rect class="typed" x="254" y="54" width="90" height="28"/></clipPath></defs>
+<rect width="1000" height="207" rx="10" fill="#0d141e"/><rect x="1" y="1" width="998" height="205" rx="9" stroke="#34465a" fill="none"/>
+<path d="M10 0H990Q1000 0 1000 10V35H0V10Q0 0 10 0" fill="#172230"/><path d="M0 35H1000" stroke="#34465a"/>
+<circle cx="21" cy="18" r="5" fill="#f07878"/><circle cx="38" cy="18" r="5" fill="#e9bd66"/><circle cx="55" cy="18" r="5" fill="#78cf98"/>
+<g font-family="Consolas,'Liberation Mono',monospace">
+<text x="500" y="22" font-size="13" fill="#9aabba" text-anchor="middle">yusuf@portfolio: ~</text>
+<text x="22" y="75" font-size="19" fill="#82dfb5" font-weight="bold">yusuf@portfolio:~$</text>
+<text x="254" y="75" font-size="19" fill="#e5edf5" clip-path="url(#type)">whoami</text>
+<g font-size="17" fill="#d7e0eb">
+<text class="output a" x="22" y="105">DevOps Engineer · London, UK</text>
+<text class="output b" x="22" y="130">Azure / AWS / Terraform / Kubernetes / Linux</text>
+<text class="output c" x="22" y="155">Currently exploring: Cloud Security &amp; DevSecOps</text></g>
+<g class="output c"><text x="22" y="185" font-size="18" fill="#82dfb5" font-weight="bold">yusuf@portfolio:~$</text><rect class="cursor" x="247" y="169" width="10" height="19" rx="1" fill="#82dfb5"/></g>
+<g class="output c"><text x="974" y="184" font-size="14" text-anchor="end" fill="#8bbcff">Explore the terminal ↗</text></g>
+</g></svg>
