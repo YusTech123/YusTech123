@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Yusuf's engineering background, skills and projects through an interactive portfolio terminal.">
+<meta name="color-scheme" content="dark light">
+<title>Yusuf M. | Portfolio terminal</title>
+<style>
+:root{color-scheme:dark;--bg:#0b111a;--panel:#0d141e;--bar:#172230;--line:#2c3b4c;--text:#d7e0eb;--muted:#9aabba;--accent:#82dfb5;--blue:#8bbcff;--amber:#e9c27b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#14263b,var(--bg) 65%);color:var(--text);font:14px/1.65 system-ui,sans-serif;min-height:100vh;padding:40px 20px}main{max-width:850px;margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap}h1{font-size:clamp(24px,5vw,38px);margin:0;letter-spacing:-1px}p{margin:5px 0;color:var(--muted)}a{color:var(--blue);text-underline-offset:3px}button,input{font:inherit}button{cursor:pointer;color:var(--text);background:var(--bar);border:1px solid var(--line);border-radius:6px;padding:6px 10px}button:hover,button:focus-visible{border-color:var(--blue)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:3px}.window{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);box-shadow:0 24px 80px #0005}.bar{display:flex;align-items:center;gap:7px;padding:12px 15px;background:var(--bar);border-bottom:1px solid var(--line);font:12px ui-monospace,monospace}.dot{width:10px;height:10px;border-radius:100%;background:#f07878}.dot:nth-child(2){background:#e9bd66}.dot:nth-child(3){background:#78cf98}.bar .name{flex:1;text-align:center;color:var(--muted)}.bar button{font-size:12px;padding:3px 8px}.screen{font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;padding:18px;min-height:260px;height:clamp(290px,49vh,460px);overflow:auto;overflow-wrap:anywhere;scrollbar-color:var(--line) var(--panel)}.entry{margin:0 0 12px;white-space:pre-wrap}.prompt{color:var(--accent);font-weight:600}.muted{color:var(--muted)}.reply{white-space:pre-wrap}.command-line{display:flex;align-items:center;gap:9px;padding:12px 18px;border-top:1px solid var(--line);font:14px ui-monospace,monospace}.command-line label{flex-shrink:0}.command-line input{background:transparent;color:var(--text);border:0;min-width:0;flex:1;outline:none;caret-color:var(--accent);padding:7px 0}.command-line input:focus-visible{outline:1px solid var(--blue);outline-offset:3px}.cursor{display:inline-block;width:8px;height:1em;vertical-align:middle;background:var(--accent);animation:blink 1s steps(1) infinite}.shortcuts{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.shortcuts button{font:12px ui-monospace,monospace}.footer{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:15px}.light{color-scheme:light;--bg:#eef3f8;--panel:#fff;--bar:#e8eff6;--line:#c4d0dc;--text:#233143;--muted:#52667b;--accent:#176844;--blue:#1358a6;--amber:#865d17;background:var(--bg)}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}@media(max-width:500px){body{padding:24px 12px}.screen{padding:14px;font-size:12px}.command-line{padding:11px;font-size:12px;gap:6px}.bar .name{font-size:11px}.bar{padding:10px}.footer{font-size:11px}}
+</style>
+</head>
+<body><main>
+<header><div><h1>Hey, I'm Yusuf.</h1><p>DevOps · Cloud Security · DevSecOps</p></div><a href="https://github.com/YusTech123">Back to GitHub</a></header>
+<section class="window" aria-label="Interactive portfolio terminal">
+<div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="name">yusuf@portfolio: ~</span><button id="theme" type="button" aria-label="Switch colour theme">Theme</button><button id="replay" type="button">Replay</button></div>
+<div class="screen" id="screen" role="log" aria-label="Terminal output" aria-live="off"></div>
+<form class="command-line" id="form"><label class="prompt" for="cmd">yusuf@portfolio:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command" placeholder="Type help"><button type="submit">Run</button></form>
+</section>
+<nav class="shortcuts" aria-label="Command shortcuts"><button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="experience">experience</button><button data-cmd="certs">certs</button><button data-cmd="projects">projects</button><button data-cmd="help">help</button><button data-cmd="clear">clear</button></nav>
+<p class="footer"><span>↑ ↓ history · Tab autocomplete · Ctrl+L clear · Ctrl+C skip animation</span><span>Simulated shell · no live system access</span></p>
+<p class="footer"><a href="https://www.linkedin.com/in/yusuf-m-tech/">LinkedIn</a><a href="https://github.com/YusTech123/pi-cloud-security-lab">Security lab</a></p>
+<noscript><p>Enable JavaScript to explore the interactive terminal. You can also visit my <a href="https://github.com/YusTech123">GitHub profile</a>.</p></noscript>
+</main>
+<script>
+'use strict';
+const screen=document.getElementById('screen'), input=document.getElementById('cmd'), form=document.getElementById('form');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const info={
+help:'whoami       About me\nskills       Technical toolkit\nexperience   Career journey\ncerts        Qualifications\nprojects     What I am building\ncurrently    Current focus\ncontact      Say hello\nls           Browse virtual files\nhistory      Recent commands\nclear        Clear terminal\nreplay       Replay welcome\ntheme        Switch theme\nTry a few Linux commands, too.',
+whoami:'Yusuf M.\nDevOps Engineer · London, UK\nMSc Software Engineering\nI build cloud infrastructure, automate delivery and enjoy figuring out how to make systems more secure.',
+skills:'CLOUD          Azure · AWS\nINFRASTRUCTURE Terraform · Docker · Kubernetes · Helm\nDELIVERY       Azure DevOps · GitHub Actions · Git\nSECURITY       IAM · RBAC · Trivy · Checkov\nSYSTEMS        Linux · Windows Server · Networking\nSCRIPTING      Bash · PowerShell · Python',
+experience:'IT support & systems administration\n  -> Infrastructure & cloud engineering\n  -> DevOps engineering\n  -> Cloud security & DevSecOps (current focus)\n\nFrom troubleshooting networks and servers to automating cloud infrastructure and supporting live services.',
+certs:'Certified Kubernetes Administrator (CKA)\nMicrosoft Azure Administrator (AZ-104)\nMicrosoft Azure Fundamentals (AZ-900)\nMSc Software Engineering — University of Westminster',
+projects:'pi-cloud-security-lab/\nA Raspberry Pi, K3s, Flask and PostgreSQL lab exploring security from code to runtime.\nSee the repository for implementation and evidence.',
+currently:'Cloud security architecture\nKubernetes hardening\nSecure CI/CD and software supply chains\nRuntime security and detection',
+contact:'Always happy to connect with people who enjoy building and learning.',
+ls:'about.txt  skills.txt  experience.txt  certs.txt  projects/  interests.txt',
+pwd:'/home/yusuf',
+sudo:'Permission denied. Least privilege, remember?',
+'kubectl get pods':'This is a simulated portfolio shell, not my live cluster. Try projects to see the lab.',
+'terraform plan':'Plan: 1 new idea, 0 boring manual tasks. Apply curiosity first.',
+ping:'Pong. The portfolio is listening.',
+exit:'Thanks for stopping by! You can close this tab whenever you like.',
+};
+const aliases={'cat about.txt':'whoami','cat skills.txt':'skills','cat experience.txt':'experience','cat certs.txt':'certs','cat interests.txt':'currently','ls projects':'projects','ls projects/':'projects','ls -la':'ls','cd projects':'projects','cat lab-notes.txt':'projects'};
+const names=[...Object.keys(info),...Object.keys(aliases),'history','clear','replay','theme'];
+const history=[];let historyIndex=0, draft='',generation=0,skip=false;
+function scroll(){screen.scrollTop=screen.scrollHeight}
+function add(text,cls='entry'){const el=document.createElement('div');el.className=cls;el.textContent=text;screen.append(el);scroll();return el}
+function link(label,url){const el=document.createElement('a');el.href=url;el.textContent=label;const row=document.createElement('div');row.className='entry';row.append(el);screen.append(row);scroll()}
+function prompt(){const el=document.createElement('div');el.className='entry';const span=document.createElement('span');span.className='prompt';span.textContent='yusuf@portfolio:~$ ';el.append(span);const cmd=document.createElement('span');el.append(cmd);screen.append(el);return cmd}
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function type(el,text,speed,token){if(reduced.matches||skip){if(token===generation)el.textContent=text;return}for(let i=0;i<text.length;i++){if(token!==generation)return;if(skip||reduced.matches){el.textContent=text;break}el.textContent=text.slice(0,i+1);if(i%5===0)scroll();await wait(speed)}scroll()}
+async function boot(){const token=++generation;skip=false;screen.replaceChildren();add('Welcome to my little corner of the internet.','entry muted');const c=prompt();await type(c,'whoami',70,token);if(token!==generation)return;const out=add('','entry reply');await type(out,info.whoami,9,token);if(token!==generation)return;add('Type help or choose a command below.','entry muted');scroll()}
+function toggleTheme(){document.body.classList.toggle('light')}
+async function run(raw){const cmd=raw.trim().toLowerCase().replace(/\s+/g,' ');if(!cmd)return;const token=++generation;skip=false;history.push(cmd);historyIndex=history.length;draft='';input.value='';if(cmd==='clear'){screen.replaceChildren();return}if(cmd==='replay'){boot();return}prompt().textContent=cmd;const key=aliases[cmd]||cmd;let result;if(cmd==='history'){result=history.map((x,i)=>(i+1)+'  '+x).join('\n')}else if(cmd==='theme'){toggleTheme();result='Theme switched.'}else if(Object.prototype.hasOwnProperty.call(info,key)){result=info[key]}else if(cmd.startsWith('sudo ')){result=info.sudo}else{result='Command not found. Type help to see what is available.'}const el=add('','entry reply');await type(el,result,7,token);if(token!==generation)return;if(key==='projects')link('Open security lab ↗','https://github.com/YusTech123/pi-cloud-security-lab');if(key==='contact')link('Connect on LinkedIn ↗','https://www.linkedin.com/in/yusuf-m-tech/');scroll()}
+form.addEventListener('submit',e=>{e.preventDefault();run(input.value);input.focus()});
+document.querySelectorAll('[data-cmd]').forEach(b=>b.addEventListener('click',()=>{run(b.dataset.cmd);input.focus()}));
+document.getElementById('theme').addEventListener('click',toggleTheme);
+document.getElementById('replay').addEventListener('click',boot);
+input.addEventListener('keydown',e=>{if(e.key==='ArrowUp'){e.preventDefault();if(historyIndex===history.length)draft=input.value;historyIndex=Math.max(0,historyIndex-1);input.value=history[historyIndex]||''}else if(e.key==='ArrowDown'){e.preventDefault();historyIndex=Math.min(history.length,historyIndex+1);input.value=historyIndex===history.length?draft:history[historyIndex]||''}else if(e.key==='Tab'&&input.value.trim()){const matches=names.filter(x=>x.startsWith(input.value.trim().toLowerCase()));if(matches.length){e.preventDefault();if(matches.length===1)input.value=matches[0];else add(matches.join('  '),'entry muted')}}else if(e.ctrlKey&&e.key.toLowerCase()==='l'){e.preventDefault();run('clear')}else if(e.ctrlKey&&e.key.toLowerCase()==='c'&&!window.getSelection().toString()){e.preventDefault();skip=true;input.value=''}});
+boot();
+</script></body></html>
