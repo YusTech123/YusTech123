@@ -1,12 +1,12 @@
-<img src="./assets/profile-banner.svg" alt="Hey, I'm Yusuf. DevOps, Cloud Security and DevSecOps." width="100%"/>
+<img src="./assets/profile-banner.svg" alt="Hey, I'm Yusuf. DevOps, Cloud Security and DevSecOps Engineer." width="100%"/>
 
-I'm a DevOps Engineer based in London. I enjoy building things in the cloud, automating the boring stuff and figuring out how to make systems more secure.
+I'm a DevOps, Cloud Security and DevSecOps Engineer based in London. I build and secure cloud infrastructure, automate delivery and enjoy solving technical problems.
 
 Outside of work, I'm usually tinkering with my Raspberry Pi, learning something new or sharing what I've learned with the tech community.
 
 [![LinkedIn](https://img.shields.io/badge/Let's_connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusuf-m-tech/) [![My projects](https://img.shields.io/badge/My_projects-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/YusTech123?tab=repositories)
 
-### Explore my background
+### Get to know me
 
 [![Animated preview of my portfolio terminal](./assets/portfolio-terminal.svg)](https://yustech123.github.io/YusTech123/)
 
@@ -25,10 +25,10 @@ Outside of work, I'm usually tinkering with my Raspberry Pi, learning something 
 
 ### Currently building
 
-**[Cloud-Native Security Lab](https://github.com/YusTech123/pi-cloud-security-lab)** — a little Raspberry Pi project that has turned into an end-to-end DevSecOps lab. I'm exploring everything from securing CI/CD pipelines to hardening Kubernetes and testing API security.
+**[Cloud-Native Security Lab](https://github.com/YusTech123/pi-cloud-security-lab)** — a little Raspberry Pi project that has turned into an end-to-end DevSecOps lab. It brings together secure CI/CD, Kubernetes hardening and API security testing.
 
 [![Container Security CI](https://github.com/YusTech123/pi-cloud-security-lab/actions/workflows/container-ci.yml/badge.svg)](https://github.com/YusTech123/pi-cloud-security-lab/actions/workflows/container-ci.yml)
 
 ---
 
-Thanks for stopping by. Feel free to explore my work or say hello on [LinkedIn](https://www.linkedin.com/in/yusuf-m-tech/).
+Thanks for stopping by. Feel free to check out my work or say hello on [LinkedIn](https://www.linkedin.com/in/yusuf-m-tech/).
