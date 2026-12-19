@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="title desc">
-<title id="title">Hey, I'm Yusuf.</title><desc id="desc">DevOps, cloud security and DevSecOps. A subtle moving signal travels between code, security and infrastructure symbols.</desc>
+<title id="title">Hey, I'm Yusuf.</title><desc id="desc">DevOps, cloud security and DevSecOps Engineer. A subtle moving signal travels between code, security and infrastructure symbols.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1929"/><stop offset="1" stop-color="#172f49"/></linearGradient></defs>
 <style>
 .signal { animation: travel 5s ease-in-out infinite; }
@@ -13,7 +13,7 @@
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="37" y="68" font-size="46" font-weight="700" fill="#f0f6fc" letter-spacing="-1.2">Hey, I'm Yusuf.</text>
 <rect class="cursor" x="365" y="34" width="4" height="37" rx="2" fill="#76d8df"/>
-<text x="39" y="110" font-size="21" fill="#b4cce4">DevOps · Cloud Security · DevSecOps</text>
+<text x="39" y="110" font-size="21" fill="#b4cce4">DevOps / Cloud Security / DevSecOps Engineer</text>
 </g>
 <g transform="translate(710 37)" stroke-linecap="round" stroke-linejoin="round">
 <path d="M24 68H232" stroke="#3b627f" stroke-width="1.5" stroke-dasharray="3 5" fill="none"/>
