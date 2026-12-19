@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-labelledby="title desc">
-<title id="title">Yusuf M. — DevOps, Cloud Security and DevSecOps</title><desc id="desc">Navy blue engineering portfolio header with a stylised code-to-runtime infrastructure diagram.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081422"/><stop offset="1" stop-color="#142d49"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#78a6d5" stroke-opacity=".09"/></pattern>
-<linearGradient id="accent"><stop stop-color="#4bd4e3"/><stop offset="1" stop-color="#5d8ef9"/></linearGradient>
-</defs>
-<rect width="1200" height="304" rx="16" fill="url(#bg)"/><rect width="1200" height="304" rx="16" fill="url(#grid)"/>
-<path d="M0 288H1200" stroke="#2b4b6b"/><rect x="46" y="37" width="5" height="225" rx="2.5" fill="url(#accent)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="title desc">
+<title id="title">Hey, I'm Yusuf.</title><desc id="desc">DevOps, cloud security and DevSecOps. A subtle moving signal travels between code, security and infrastructure symbols.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1929"/><stop offset="1" stop-color="#172f49"/></linearGradient></defs>
+<style>
+.signal { animation: travel 5s ease-in-out infinite; }
+.cursor { animation: blink 1.4s ease-in-out infinite; }
+@keyframes travel { 0%,12% { transform: translateX(0px); opacity: .8; } 48%,60% { transform: translateX(104px); opacity: 1; } 86%,100% { transform: translateX(208px); opacity: .8; } }
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .signal,.cursor { animation: none; } }
+</style>
+<rect width="1000" height="156" rx="12" fill="url(#bg)"/>
+<rect x="1" y="1" width="998" height="154" rx="11" fill="none" stroke="#2b4662"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="75" y="61" font-size="15" letter-spacing="3" fill="#87dce8" font-weight="700">ENGINEERING PORTFOLIO  /  LONDON, UK</text>
-<text x="70" y="130" font-size="70" fill="#f1f6ff" font-weight="700" letter-spacing="-2">Yusuf M.</text>
-<text x="75" y="174" font-size="29" fill="#b5d9fc" font-weight="600">DevOps · Cloud Security · DevSecOps</text>
-<text x="75" y="210" font-size="20" fill="#a9bcd2">Building and securing infrastructure from code to runtime.</text>
-<text x="75" y="257" font-size="15" font-weight="700" fill="#d3e5fa" letter-spacing="1">AZURE   /   AWS   /   TERRAFORM   /   KUBERNETES</text>
+<text x="37" y="68" font-size="46" font-weight="700" fill="#f0f6fc" letter-spacing="-1.2">Hey, I'm Yusuf.</text>
+<rect class="cursor" x="365" y="34" width="4" height="37" rx="2" fill="#76d8df"/>
+<text x="39" y="110" font-size="21" fill="#b4cce4">DevOps · Cloud Security · DevSecOps</text>
 </g>
-<g transform="translate(858 35)" fill="none">
-<rect x="0" y="0" width="290" height="235" rx="12" fill="#091a2b" stroke="#365674"/>
-<g stroke="#365674"><path d="M0 31H290"/><path d="M145 31V51M145 95V112M145 164V181" stroke-dasharray="3 4"/></g>
-<g fill="#6e8eae"><circle cx="15" cy="15" r="3"/><circle cx="27" cy="15" r="3"/><circle cx="39" cy="15" r="3"/></g>
-<g font-family="monospace" font-size="12" letter-spacing="1" fill="#8ab8d7"><text x="65" y="19">SECURE DELIVERY</text></g>
-<g stroke="#66c8ee" stroke-width="1.6"><rect x="95" y="51" width="100" height="44" rx="8" fill="#132f48"/><path d="M130 66l-8 7 8 7m30-14 8 7-8 7m-12-16-6 20"/><path d="M145 95v19m0 51v17"/><path d="M140 108l5 6 5-6m-10 68 5 6 5-6"/></g>
-<path d="M145 113l30 10v17c0 16-14 26-30 33-16-7-30-17-30-33v-17z" fill="#123a4b" stroke="#55d7d5" stroke-width="1.8"/>
-<path d="M134 141l8 8 15-17" stroke="#70e7d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g stroke="#6da6ff" stroke-width="1.6" fill="#172e50"><rect x="73" y="182" width="42" height="31" rx="5"/><rect x="124" y="182" width="42" height="31" rx="5"/><rect x="175" y="182" width="42" height="31" rx="5"/><path d="M94 182v-8h102v8M145 174v8" fill="none"/></g>
-<g fill="#80aefc"><circle cx="84" cy="193" r="2"/><circle cx="135" cy="193" r="2"/><circle cx="186" cy="193" r="2"/><path d="M91 193h15v2H91zm51 0h15v2h-15zm51 0h15v2h-15z"/></g>
-</g></svg>
+<g transform="translate(710 37)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 68H232" stroke="#3b627f" stroke-width="1.5" stroke-dasharray="3 5" fill="none"/>
+<g fill="#12283d" stroke="#456985"><rect x="0" y="0" width="48" height="48" rx="10"/><rect x="104" y="0" width="48" height="48" rx="10"/><rect x="208" y="0" width="48" height="48" rx="10"/></g>
+<g fill="none" stroke="#92cafa" stroke-width="2"><path d="M17 18l-7 6 7 6m14-12 7 6-7 6m-4-15-6 18"/><path d="M128 10l12 5v10c0 7-5 11-12 15-7-4-12-8-12-15V15z"/><path d="M122 25l4 4 8-9" stroke="#7ce2d3"/><rect x="219" y="12" width="26" height="10" rx="2"/><rect x="219" y="26" width="26" height="10" rx="2"/><path d="M224 17h2m-2 14h2"/></g>
+<g stroke="#456985" fill="none"><path d="M24 48v20m104-20v20m104-20v20"/></g>
+<g fill="#4c789b"><circle cx="24" cy="68" r="3"/><circle cx="128" cy="68" r="3"/><circle cx="232" cy="68" r="3"/></g>
+<g class="signal"><circle cx="24" cy="68" r="9" fill="#72e0dd" opacity=".14"/><circle cx="24" cy="68" r="4" fill="#8af0e4"/></g>
+</g>
+</svg>
