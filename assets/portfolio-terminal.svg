@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="207" viewBox="0 0 1000 207" role="img" aria-labelledby="title desc">
-<title id="title">Explore my portfolio terminal</title><desc id="desc">Animated preview of Yusuf's technical background. Click to explore the interactive portfolio once GitHub Pages is enabled.</desc>
+<title id="title">My portfolio terminal</title><desc id="desc">Animated preview of Yusuf's technical background. Click to open the interactive portfolio.</desc>
 <style>
 .cursor{animation:blink 1.1s steps(1) infinite}
 .output{animation:appear .45s both}
@@ -17,9 +17,9 @@
 <text x="22" y="75" font-size="19" fill="#82dfb5" font-weight="bold">yusuf@portfolio:~$</text>
 <text x="254" y="75" font-size="19" fill="#e5edf5" clip-path="url(#type)">whoami</text>
 <g font-size="17" fill="#d7e0eb">
-<text class="output a" x="22" y="105">DevOps Engineer · London, UK</text>
+<text class="output a" x="22" y="105">DevOps / Cloud Security / DevSecOps Engineer</text>
 <text class="output b" x="22" y="130">Azure / AWS / Terraform / Kubernetes / Linux</text>
-<text class="output c" x="22" y="155">Currently exploring: Cloud Security &amp; DevSecOps</text></g>
+<text class="output c" x="22" y="155">Building and securing cloud infrastructure · London, UK</text></g>
 <g class="output c"><text x="22" y="185" font-size="18" fill="#82dfb5" font-weight="bold">yusuf@portfolio:~$</text><rect class="cursor" x="247" y="169" width="10" height="19" rx="1" fill="#82dfb5"/></g>
-<g class="output c"><text x="974" y="184" font-size="14" text-anchor="end" fill="#8bbcff">Explore the terminal ↗</text></g>
+<g class="output c"><text x="974" y="184" font-size="14" text-anchor="end" fill="#8bbcff">Open the terminal ↗</text></g>
 </g></svg>
