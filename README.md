@@ -4,7 +4,13 @@ I'm a DevOps Engineer based in London. I enjoy building things in the cloud, aut
 
 Outside of work, I'm usually tinkering with my Raspberry Pi, learning something new or sharing what I've learned with the tech community.
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusuf-m-tech/) &nbsp; [My projects](https://github.com/YusTech123?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/Let's_connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusuf-m-tech/) [![My projects](https://img.shields.io/badge/My_projects-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/YusTech123?tab=repositories)
+
+### Explore my background
+
+[![Animated preview of my portfolio terminal](./assets/portfolio-terminal.svg)](https://yustech123.github.io/YusTech123/)
+
+[Open the interactive terminal](https://yustech123.github.io/YusTech123/) — try `whoami`, `skills`, `experience` or `help`.
 
 ### What I work with
 
@@ -22,16 +28,6 @@ Outside of work, I'm usually tinkering with my Raspberry Pi, learning something 
 **[Cloud-Native Security Lab](https://github.com/YusTech123/pi-cloud-security-lab)** — a little Raspberry Pi project that has turned into an end-to-end DevSecOps lab. I'm exploring everything from securing CI/CD pipelines to hardening Kubernetes and testing API security.
 
 [![Container Security CI](https://github.com/YusTech123/pi-cloud-security-lab/actions/workflows/container-ci.yml/badge.svg)](https://github.com/YusTech123/pi-cloud-security-lab/actions/workflows/container-ci.yml)
-
-<details>
-<summary> A little more about me</summary>
-
-- MSc Software Engineering, University of Westminster
-- Certified Kubernetes Administrator (CKA)
-- Microsoft Azure Administrator (AZ-104) and Azure Fundamentals (AZ-900)
-- Currently exploring cloud security, software supply chain security and runtime security.
-
-</details>
 
 ---
 
