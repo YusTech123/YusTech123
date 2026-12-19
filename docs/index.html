@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore Yusuf's engineering background, skills and projects through an interactive portfolio terminal.">
+<meta name="description" content="Discover Yusuf's engineering background, skills and projects through an interactive portfolio terminal.">
 <meta name="color-scheme" content="dark light">
 <title>Yusuf M. | Portfolio terminal</title>
 <style>
@@ -12,7 +12,7 @@
 </style>
 </head>
 <body><main>
-<header><div><h1>Hey, I'm Yusuf.</h1><p>DevOps · Cloud Security · DevSecOps</p></div><a href="https://github.com/YusTech123">Back to GitHub</a></header>
+<header><div><h1>Hey, I'm Yusuf.</h1><p>DevOps / Cloud Security / DevSecOps Engineer</p></div><a href="https://github.com/YusTech123">Back to GitHub</a></header>
 <section class="window" aria-label="Interactive portfolio terminal">
 <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="name">yusuf@portfolio: ~</span><button id="theme" type="button" aria-label="Switch colour theme">Theme</button><button id="replay" type="button">Replay</button></div>
 <div class="screen" id="screen" role="log" aria-label="Terminal output" aria-live="off"></div>
@@ -21,7 +21,7 @@
 <nav class="shortcuts" aria-label="Command shortcuts"><button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="experience">experience</button><button data-cmd="certs">certs</button><button data-cmd="projects">projects</button><button data-cmd="help">help</button><button data-cmd="clear">clear</button></nav>
 <p class="footer"><span>↑ ↓ history · Tab autocomplete · Ctrl+L clear · Ctrl+C skip animation</span><span>Simulated shell · no live system access</span></p>
 <p class="footer"><a href="https://www.linkedin.com/in/yusuf-m-tech/">LinkedIn</a><a href="https://github.com/YusTech123/pi-cloud-security-lab">Security lab</a></p>
-<noscript><p>Enable JavaScript to explore the interactive terminal. You can also visit my <a href="https://github.com/YusTech123">GitHub profile</a>.</p></noscript>
+<noscript><p>Enable JavaScript to use the interactive terminal. You can also visit my <a href="https://github.com/YusTech123">GitHub profile</a>.</p></noscript>
 </main>
 <script>
 'use strict';
@@ -29,11 +29,11 @@ const screen=document.getElementById('screen'), input=document.getElementById('c
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const info={
 help:'whoami       About me\nskills       Technical toolkit\nexperience   Career journey\ncerts        Qualifications\nprojects     What I am building\ncurrently    Current focus\ncontact      Say hello\nls           Browse virtual files\nhistory      Recent commands\nclear        Clear terminal\nreplay       Replay welcome\ntheme        Switch theme\nTry a few Linux commands, too.',
-whoami:'Yusuf M.\nDevOps Engineer · London, UK\nMSc Software Engineering\nI build cloud infrastructure, automate delivery and enjoy figuring out how to make systems more secure.',
+whoami:'Yusuf M.\nDevOps / Cloud Security / DevSecOps Engineer · London, UK\nMSc Software Engineering\nI build and secure cloud infrastructure, automate software delivery and validate security controls.',
 skills:'CLOUD          Azure · AWS\nINFRASTRUCTURE Terraform · Docker · Kubernetes · Helm\nDELIVERY       Azure DevOps · GitHub Actions · Git\nSECURITY       IAM · RBAC · Trivy · Checkov\nSYSTEMS        Linux · Windows Server · Networking\nSCRIPTING      Bash · PowerShell · Python',
-experience:'IT support & systems administration\n  -> Infrastructure & cloud engineering\n  -> DevOps engineering\n  -> Cloud security & DevSecOps (current focus)\n\nFrom troubleshooting networks and servers to automating cloud infrastructure and supporting live services.',
+experience:'IT support & systems administration\n  -> Infrastructure & cloud engineering\n  -> DevOps engineering\n  -> Cloud security & DevSecOps engineering\n\nFrom troubleshooting networks and servers to automating cloud infrastructure and supporting live services.',
 certs:'Certified Kubernetes Administrator (CKA)\nMicrosoft Azure Administrator (AZ-104)\nMicrosoft Azure Fundamentals (AZ-900)\nMSc Software Engineering — University of Westminster',
-projects:'pi-cloud-security-lab/\nA Raspberry Pi, K3s, Flask and PostgreSQL lab exploring security from code to runtime.\nSee the repository for implementation and evidence.',
+projects:'pi-cloud-security-lab/\nA Raspberry Pi, K3s, Flask and PostgreSQL lab implementing and validating security controls from code to runtime.\nSee the repository for implementation and evidence.',
 currently:'Cloud security architecture\nKubernetes hardening\nSecure CI/CD and software supply chains\nRuntime security and detection',
 contact:'Always happy to connect with people who enjoy building and learning.',
 ls:'about.txt  skills.txt  experience.txt  certs.txt  projects/  interests.txt',
